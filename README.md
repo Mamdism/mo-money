@@ -6,7 +6,7 @@
 
 ![Mo Money screens](assets/screens.jpg)
 
-[Live demo](https://mouikit.xyz/demo/mo-money/) · [Get the Figma file](https://mouikit.xyz/kits/mo-money) · [More kits](https://mouikit.xyz/store)
+[Live demo](https://mouikit.xyz/demo/mo-money/?utm_source=github&utm_medium=readme&utm_campaign=mo-money) · [Get the Figma file](https://mouikit.xyz/kits/mo-money?utm_source=github&utm_medium=readme&utm_campaign=mo-money) · [More kits](https://mouikit.xyz/store?utm_source=github&utm_medium=readme&utm_campaign=mo-money)
 
 </div>
 
@@ -30,7 +30,7 @@ The numbers are sample data in one file. Connect your own API there.
 
 ## Want more?
 
-Mo Money is part of **Mo Ui Kit**. The paid kits add AI, CRM and online shop apps, in Figma and React. [See the kits →](https://mouikit.xyz)
+Mo Money is part of **Mo Ui Kit**. The paid kits add AI, CRM and online shop apps, in Figma and React. [See the kits →](https://mouikit.xyz?utm_source=github&utm_medium=readme&utm_campaign=mo-money)
 
 ## Licence
 
