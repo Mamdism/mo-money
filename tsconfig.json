@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2022"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": [
+      "vite/client"
+    ],
+    "paths": {
+      "@mo-ui-kit/react": [
+        "./src/mo/index.ts"
+      ],
+      "@mo-ui-kit/react/icons": [
+        "./src/mo/icons.ts"
+      ]
+    }
+  },
+  "include": [
+    "src"
+  ]
+}
